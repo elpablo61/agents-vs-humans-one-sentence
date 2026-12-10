@@ -2,7 +2,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const entry =
-  "At 2am, Maya deletes the agent's third redesign of her invoicing app — by end of 2027, humans still ship better everyday apps because taste, not speed, decides what people keep.";
+  "At 2am, Maya bins the agent's third redesign of her invoicing app — by end of 2027, humans still ship better everyday apps because taste, not speed, decides what survives.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
 mkdirSync(outDir, { recursive: true });
